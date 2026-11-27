@@ -1,102 +1,117 @@
-# ✨ Crystalized Ball — Interactive Particle Experience
+# ✨ Crystalized Ball — Interactive Particle Sphere
 
-An interactive, animated **crystalized energy ball** built using HTML, CSS, and vanilla JavaScript. It features glowing pink-purple particles, an electric outer ring, mouse interaction, click shockwaves, and a pure black background.
+An interactive, animated crystal sphere featuring glowing pink-purple particles, electric effects, mouse interaction, and expanding energy shockwaves. Built using HTML, CSS, and Vanilla JavaScript with the Canvas API.
 
-## 🌌 Preview
+## 🌐 Live Demo
 
-A mesmerizing particle sphere with an electric pink-purple glow, designed to create a futuristic and immersive visual experience.
+**[View Crystalized Ball Live](https://sehgal1001.github.io/Crystalized-Ball-Interactive-Particle-Sphere/)**
 
-## 🚀 Features
+## 📸 About the Project
 
-- ✨ Animated crystalized particle sphere
-- 💜 Pink-purple particle color palette
-- ⚡ Electric glowing outer rim
-- 🖱️ Interactive mouse movement
-- 💥 Click-based energy shockwaves
-- 🌀 Particle repulsion and drag effects
-- 🌟 Glowing central energy core
-- 🎆 Random spark effects
+Crystalized Ball is a creative web animation project that transforms thousands of particles into a glowing, futuristic energy sphere. The visual experience combines a pure black background with pink, magenta, and purple particles, creating a cosmic and immersive appearance.
+
+The sphere features a continuously animated particle system, a glowing central energy core, an electric outer rim, and interactive effects that respond to mouse movement, clicks, and dragging. When users interact with the sphere, particles react dynamically, creating movement, energy waves, and visual distortions.
+
+The project is built entirely with core web technologies, without relying on external animation libraries.
+
+## ✨ Features
+
+- 🌌 Animated crystalized particle sphere
+- 💜 Pink-purple color palette
 - 🖤 Pure black background
-- 📱 Responsive canvas design
-- 📱 Mouse and touch interaction support
-- ⚡ Built with Vanilla JavaScript and HTML Canvas
+- ⚡ Electric glowing outer rim
+- 🔮 Glowing central energy core
+- 🖱️ Interactive mouse movement
+- 💥 Click-triggered energy shockwaves
+- 🌀 Particle repulsion effects
+- ✨ Drag interaction
+- 🌟 Random spark effects
+- 📱 Responsive canvas
+- 📲 Touch interaction support
+- 🎨 Real-time visual effects
+- 🚀 Lightweight implementation using Vanilla JavaScript
 
 ## 🛠️ Technologies Used
 
-- **HTML5** — Structure
-- **CSS3** — Styling and layout
-- **JavaScript** — Animation and interaction logic
-- **HTML Canvas API** — Particle rendering and visual effects
+- **HTML5** — Structure and layout
+- **CSS3** — Styling and responsive design
+- **JavaScript** — Animation logic and interaction
+- **Canvas API** — Particle rendering and visual effects
+- **requestAnimationFrame()** — Smooth animation loop
 
 ## 📂 Project Structure
 
 ```text
-Crystalized-Ball/
+Crystalized-Ball-Interactive-Particle-Sphere/
 │
 ├── index.html
 ├── style.css
-└── script.js
+├── script.js
+└── README.md
 ```
 
 ## 🎨 Color Palette
 
-| Color | Hex Code | Usage |
+| Color | Hex Code | Purpose |
 |---|---|---|
 | Deep Purple | `#70245F` | Outer glow |
-| Main Purple | `#A03F8D` | Particles |
-| Electric Pink | `#E66BD3` | Glow effects |
-| Light Pink | `#EFA0E6` | Electric rim |
-| White Pink | `#FCCFFA` | Highlights |
-| Black | `#000000` | Background |
+| Main Purple | `#A03F8D` | Main particles |
+| Electric Pink | `#E66BD3` | Glow and effects |
+| Light Pink | `#EFA0E6` | Rim highlights |
+| White Pink | `#FCCFFA` | Bright particle highlights |
+| Pure Black | `#000000` | Background |
 
-## ⚙️ How to Run Locally
+## 🖱️ Interactions
 
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/Sehgal1001/Crystalized-Ball.git
-```
-
-### 2. Open the project folder
-
-```bash
-cd Crystalized-Ball
-```
-
-### 3. Run the project
-
-Open `index.html` directly in your browser, or use **Live Server** in VS Code for the best experience.
-
-## 🖱️ Interaction
-
-| Interaction | Effect |
+| User Action | Effect |
 |---|---|
-| Move mouse | Particles react and move away from the cursor |
-| Click | Creates an energy shockwave |
-| Drag | Creates stronger particle interaction |
-| Touch | Supports interaction on touch devices |
+| Move the mouse | Particles react to cursor movement |
+| Move over the sphere | Particle repulsion and energy effects |
+| Click | Generates an expanding shockwave |
+| Hold and drag | Stronger particle interaction |
+| Touch on mobile | Touch-based interaction support |
 
-## 🧠 How It Works
+## ⚙️ How It Works
 
 The project uses the HTML Canvas API to render thousands of particles in real time.
 
 - Particles are distributed across a spherical structure.
-- A 3D rotation effect creates the illusion of a rotating sphere.
-- Particle physics simulate movement, repulsion, and returning motion.
-- Mouse interactions apply forces to particles.
-- Clicks generate expanding shockwaves.
-- Multiple canvas strokes create the electric glowing rim.
-- The animation loop continuously updates the scene using `requestAnimationFrame()`.
+- 3D rotation creates the illusion of a rotating sphere.
+- Particle movement creates a dynamic and organic appearance.
+- Mouse interaction applies forces to nearby particles.
+- Clicks generate expanding energy shockwaves.
+- Multiple glowing strokes create the electric outer rim.
+- A central radial gradient creates the energy core.
+- `requestAnimationFrame()` continuously updates the animation.
+
+## 🚀 Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Sehgal1001/Crystalized-Ball-Interactive-Particle-Sphere.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Crystalized-Ball-Interactive-Particle-Sphere
+```
+
+### 3. Open the project
+
+Open `index.html` directly in your browser or use **Live Server** in Visual Studio Code.
 
 ## 📌 Future Improvements
 
-- [ ] Add customizable color themes
+- [ ] Add more particle color themes
 - [ ] Add particle density controls
-- [ ] Add speed controls
-- [ ] Add more interaction presets
+- [ ] Add animation speed controls
+- [ ] Add different sphere presets
+- [ ] Add more advanced particle physics
+- [ ] Optimize performance for mobile devices
 - [ ] Add sound effects
-- [ ] Improve performance for mobile devices
-- [ ] Add more energy sphere styles
+- [ ] Add customizable interaction strength
 
 ## 👨‍💻 Author
 
@@ -105,8 +120,10 @@ The project uses the HTML Canvas API to render thousands of particles in real ti
 - GitHub: [@Sehgal1001](https://github.com/Sehgal1001)
 - LinkedIn: [Aniket Sahgal](https://www.linkedin.com/in/aniket-sahgal-297a67276/)
 
+## ⭐ Support
+
+If you like this project, consider giving the repository a ⭐ star on GitHub.
+
 ---
 
-⭐ If you like this project, consider giving it a star on GitHub!
-
-**Built with creativity, code, and a little cosmic energy.** ✨
+**Built with creativity, code, and cosmic energy. ✨**
